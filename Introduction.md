@@ -2,6 +2,7 @@
 
 *Towel* is a project to provide some facilities to the swing development.
 
+See the [[Changelog]] for know about updates and versions.
 
 ## Details
 
