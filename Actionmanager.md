@@ -147,6 +147,7 @@ private JButton add;
 ```
 
 In this case when add is pressed:
+
 1° - The openSession method is called
 
 2° - The actionPerformed of the AddListener class is called
