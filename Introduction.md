@@ -24,8 +24,8 @@ Towel features:
     * [[AggregateFunctions]]
 
 ## Help Us
-  * See the [[ToDoList]]
-  * Get the [[Source Code|http://code.google.com/p/towel/source/checkout]]
+  * See our [[Brainstorm]]
+  * Get the source code and find something interesting to create or improve a existing solution.
 
 ## Curiosity
 The Hitch Hiker's Guide to the Galaxy has a few things to say on the subject of towels.
