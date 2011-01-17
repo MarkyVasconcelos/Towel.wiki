@@ -13,6 +13,8 @@ Well, to not forgive, I'll store here the ideas to be implemented in this projec
 
 *TableModel Special Column*, show cells with values like "Diff between dates" and etc.
 
+*Internationalize texts
+
 ### Bug fix 
 -None
 
