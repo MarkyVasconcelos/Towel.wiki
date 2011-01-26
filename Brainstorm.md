@@ -15,6 +15,8 @@ Well, to not forgive, I'll store here the ideas to be implemented in this projec
 
 *Internationalize texts
 
+*FieldAcessHandler acess fields hierarchy
+
 ### Bug fix 
 -None
 
