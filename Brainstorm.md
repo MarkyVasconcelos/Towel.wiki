@@ -3,7 +3,7 @@
 All ideas to-do on this project.
 
 
-Well, to not forgive, I'll store here the ideas to be implemented in this project.
+Well, to not forget, I'll store here some ideas to implement in this project.
 
 ### New Features 
 
