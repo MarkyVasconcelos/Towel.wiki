@@ -1,5 +1,20 @@
 ## Project changelog.
 
+10/02/2011: Changelog in version 1.1
+
+New features:
+JTableView, is a JTable with a fixed line with the result of an AggregateFunction over the main table.
+com.towel.sound package, it's add support to play songs on Swing, and it's very easy to use, made by ViniGodoy.
+DynamicFormatter a generic formatter made by Felipe Priuli.
+HashBuilder an easy way to calculate the hashcode of objects, made by ViniGodoy.
+
+Improvements:
+JImagePanel now supports sequencing images, the old ImageLoopPanel was deprecated.
+ObjectTableModel now use fireTableCellChanged instead of fireTableDataChanged.
+ObjectTableModel now implements Iterable to use the model in a for-each.
+
+The Java Docs is almost complete, special thanks to Marco A. Biscaro and Felipe Priuli.
+
 13/12/2010: Changelog in version 1.0
 
 The version 1.0 of this project, is the version 2.8 of the Mark Utils project, plus the new features.
