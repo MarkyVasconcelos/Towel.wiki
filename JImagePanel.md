@@ -9,7 +9,7 @@ To use:
 	<li>Show it.</li>
 </ul>
 The following code do it:
-[sourcecode language="java"]
+```java
 import java.awt.Dimension;
 import java.awt.image.BufferedImage;
 import java.io.File;
@@ -38,13 +38,13 @@ public class JImagePanelSingleTest {
 		return ImageIO.read(new File(file));
 	}
 }
-[/sourcecode]
+```
 
 With it we got a screen with the file 1.png as background and it's resized to the maximum of the screen.
 
 To don't grow, set the FillType as this example:
 
-[sourcecode language="java"]
+```java
 public class JImagePanelSingleTest {
 	public static void main(String[] args) throws Throwable {
 		JImagePanel panel = new JImagePanel(
@@ -65,7 +65,7 @@ public class JImagePanelSingleTest {
 		return ImageIO.read(new File(file));
 	}
 }
-[/sourcecode]
+```
 
 
 To use the loop mode, is just needed to use the constructor with needs a long and a image array, the first parameter is the time to change between each image, in milliseconds. 
@@ -73,7 +73,7 @@ When created, a Thread is fired to actualize the images, it's daemon and will no
 It's possible to use the FillType within the loop mode too.
 
 The code is almost the same:
-[sourcecode language="java"]
+```java
 public class JImagePanelLoopTest {
 	public static void main(String[] args) throws Throwable {
 		JImagePanel panel = new JImagePanel(10, new BufferedImage[] {
@@ -102,6 +102,6 @@ public class JImagePanelLoopTest {
 		return ImageIO.read(new File(file));
 	}
 }
-[/sourcecode]
+```
 
 The result is an animation.
