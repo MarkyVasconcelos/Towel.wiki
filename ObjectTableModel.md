@@ -1,6 +1,4 @@
-#summary A powerfull TableModel.
-
-= Index =
+# Index
 ----
 1. Motivation
 
@@ -23,7 +21,7 @@
 2.2.2 FieldHandler and MethodHandler
 ----
 
-==1. Motivation==
+## 1. Motivation
 "DON'T use DefaultTableModel", it's common to me to meet people who got problems using the DefaultTableModel implementation and my tip is it, don't use then. But implement one who make all the work easy for us, are not so easy too. So I implemented one and come here to share with all.
 
 My goal is to write a single TableModel, simple, extensible, legible and powerfull. And it's come possible with Reflection and Annotations. 
@@ -42,9 +40,9 @@ With this model you:
 
 •If you dont like annotations you can still use it.(See chapter 2.2.1), 
 
-==2. Let's Code==
-===2.1 Basic===
-====2.1.1 Introduction====
+## 2. Let's Code
+## 2.1 Basic
+### 2.1.1 Introduction
 First: Download the objecttablemodel.zip archive who contains the source code of the project.
 
 The interesting classes of this project are.
@@ -160,7 +158,7 @@ You can especify the column name too. Just put a colon (:) after the field name 
    resolver, "name:Person Name,age:Person Age,parent.name:Parent Name,parent.age:Parent Age"); 
 ```
 
-====2.1.2 Custom Formatters====
+### 2.1.2 Custom Formatters
 In most cases only String is enough to suply the correct visualization.
 
 But if we need to place a Calendar field in our table?
@@ -264,7 +262,7 @@ And the third column will have a value like "26/06/1991".
 
 More suitable for view instead the standard Calendar.toString().
 
-====2.1.3 Methods from the List interface.====
+### 2.1.3 Methods from the List interface.
 I added methods from the List interface in the model and it's become simple to add and remove objects as we do on lists. 
 
 And here a example with thoses methods. 
@@ -291,7 +289,7 @@ And here a example with thoses methods.
 	model.clean(); 
 ```
 
-====2.1.4 Updating and getting objects from the model====
+### 2.1.4 Updating and getting objects from the model
 Of course. A table is not only for show data. In the model theres a method called setEditDefault  and the method isEditable(int x, int y) return this value.(It means if it's set to true, all table is editable. And false all table is not editable).
 
 If it's set to true you can edit the cells. After the focus lost the table call the setValueAt in the Model and it's set in the properly object.
@@ -391,7 +389,7 @@ public class AnnotationResolverTest {
 
 Any change in the cell will update the object. 
 
-=====Getting the object of the row.=====
+### Getting the object of the row.
 
 The worse part to work with JTables are getting it's values. Almost all time we need to get the values with getValutAt and set to the properly value in the object. But the aims of this project are make it come to pass.
 
@@ -412,9 +410,9 @@ The folowing code returns the Person at the second row.
 		System.out.println(person.getName()); 
 ```
 
-===2.2 Advanced===
+## 2.2 Advanced
 All until here is enough to use the model. But is still possible extend the functions of the table to serve any purpose.
-====2.2.1 FieldResolver====
+### 2.2.1 FieldResolver
 All the background of this project are in this class. The @Resolvable and the AnnotationResolver are only for create FieldResolver instances for the ObjectTableModel.
 
 But you can still use it instead the annotations.
@@ -443,7 +441,7 @@ Are equivalent for this code(assuming the Person class is properly annotated wit
 		"name,age,parent.name:Parent,parent.age:Parent age,birth: Birth day");
 		tableModel.setData(getData());
 ```
-=====Field Resolver Factory=====
+### Field Resolver Factory
 The FieldResolverFactory are only for code legibility to make it easy to create new FieldResolvers. It's constructor need a Class<?> object who represent the class who we are creating field resolvers(The same as we pass in the FieldResolver constructor)
 
  The  main methods are: 
@@ -472,7 +470,7 @@ The first example using FieldResolver using the factory should be.
 						parentAgeRslvr, birthRslvr });
 ```
 
-====2.2.2 FieldHandler and MethodHandler.====
+### 2.2.2 FieldHandler and MethodHandler.
 Until here we are using the default FieldAccessHandler who are the FieldHandler.
 
 Using this, we dont need any getter/setters for our attributes in the class. All are accessed directly by Reflection.
