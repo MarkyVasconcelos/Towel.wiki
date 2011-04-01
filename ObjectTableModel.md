@@ -1,5 +1,5 @@
 # Index
-----
+
 1. Motivation
 
 2. Let’s Code
@@ -19,6 +19,7 @@
 2.2.1 FieldResolver
 
 2.2.2 FieldHandler and MethodHandler
+
 ----
 
 ## 1. Motivation
