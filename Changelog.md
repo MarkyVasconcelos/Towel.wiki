@@ -1,5 +1,13 @@
 ## Project changelog.
 
+25/05/2011: Changelog in version 1.2
+New features:
+A new component was added on com.towel.swing named CalendarView, it's a DatePicker for Swing.
+
+API Improvements:
+FieldResolver can now access the fields through the hierarchy of the object;
+No need to annotate every element with @Resolvable, in this case, DefaultFormatter and FieldHandler are the default arguments
+
 10/02/2011: Changelog in version 1.1
 
 New features:
