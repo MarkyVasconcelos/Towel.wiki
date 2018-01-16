@@ -98,7 +98,7 @@ public class PersonForm extends JFrame {
 		pack();
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		setLocationRelativeTo(null);
-		binder = new AnnotaddedBinder(this);
+		binder = new AnnotatedBinder(this);
 	}
 	public static void main(String[] args) {
 		new PersonForm().setVisible(true);
